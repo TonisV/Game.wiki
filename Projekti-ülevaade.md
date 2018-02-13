@@ -4,8 +4,6 @@
 * **Mängumootor** - Unity
 * **Platvorm** - Windows
 
-***
-
 ## Tiim
 * **Frank Westholm**   - Graafika
 * **Margus Andrei**    - Graafika
