@@ -1,10 +1,12 @@
 ## Mängu idee
 
-**Tüüp** - 2d platformer
-**Mängumootor** - Unity
-**Platvorm** - Windows
+* **Tüüp** - 2d platformer
+* **Mängumootor** - Unity
+* **Platvorm** - Windows
 
-## Meie tiim
+***
+
+## Tiim
 * **Frank Westholm**   - Graafika
 * **Margus Andrei**    - Graafika
 * **Margus Pokrovski** - Heli
