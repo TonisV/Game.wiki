@@ -12,6 +12,7 @@
 * nupp continue
 * nupp credits
 * nupp exit
+* taustapilt
 
 ## Sissejuhatav video
 
