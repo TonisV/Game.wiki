@@ -1,8 +1,15 @@
 # Esmased vaated mängust
 
 ## Esileht
-
 ![Esileht](https://lh6.googleusercontent.com/vx6qLhhy-UAK_80D9pA6u-amkHs98Xg9VY2La-SbihDsZOCSxZlXUU6MxeKQzGiNQloa6jXo5zdNWTVZlRJS=w2560-h917)
+**Helid**
+* taustamuusika
+* nupule vajutus
+**Graafika**
+* nupp start
+* nupp continue
+* nupp credits
+* nupp exit
 
 ## Sissejuhatav video
 
