@@ -29,3 +29,12 @@
 ## Lõpptiitrid
 
 ![Lõpptiitrid](https://lh3.googleusercontent.com/45zGNdyaamltx9a8yzRwlSEiSo3-ZU96wVdOLdzsZRjVHzHhQ9uWuts-Dr5wsptoBW3SdWwtu7I52x33d-vY=w2560-h917)
+
+**Helid**
+* taustamuusika
+* nupule vajutus
+
+**Graafika**
+* nupp back
+* taustapilt
+* tiitrid
