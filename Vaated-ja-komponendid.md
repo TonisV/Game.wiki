@@ -1,6 +1,6 @@
 # Esmased vaated mängust
 
-## Esileht
+## Mängu algusmenüü
 ![Esileht](https://github.com/TonisV/Game/blob/master/proto/screens/start-screen.png)
 
 **Helid**
@@ -14,8 +14,7 @@
 * nupp exit (graafika illukas)
 * taustapilt (graafika illukas)
 
-## Sissejuhatav video
-
+## Mängu sissejuhatav video/koomiks
 ![Sissejuhatav video](https://github.com/TonisV/Game/blob/master/proto/screens/start-cutscene.png)
 
 **Helid**
