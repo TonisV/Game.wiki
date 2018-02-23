@@ -2,6 +2,8 @@
 
 ## Esileht
 ![Esileht](https://lh6.googleusercontent.com/vx6qLhhy-UAK_80D9pA6u-amkHs98Xg9VY2La-SbihDsZOCSxZlXUU6MxeKQzGiNQloa6jXo5zdNWTVZlRJS=w2560-h917)
+![F1 Help menüü](https://lh6.googleusercontent.com/F-jaNWCZPz_ADQcbuGeCwO9HqBthWr22eNBe21x6P_qu2yhMly2LQbB28IxXk_5_2DBUYj98KlfO-bXY1u6G=w1920-h917)
+![Mängu menüü](https://lh3.googleusercontent.com/CP_E3LWDwj1vC7W-S7EmKdV3slEp0WvGYPWzbkFm4SUGuOUmdIhOHUY3ngt_mH2fcYIeKDrpl4FqAbqJ8x-5=w1920-h917)
 
 **Helid**
 * taustamuusika
