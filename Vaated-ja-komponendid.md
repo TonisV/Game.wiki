@@ -62,6 +62,14 @@
 ## Mängu lõpetav video/koomiks
 ![Lõpu video](https://github.com/TonisV/Game/blob/master/proto/screens/end-cutscene.png)
 
+**Helid**
+* taustamuusika
+
+**Graafika**
+* tausta video või illukas tehtud koomiks
+* skippimise tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
+* koomiksi tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
+
 ***
 
 ## Lõpptiitrid
