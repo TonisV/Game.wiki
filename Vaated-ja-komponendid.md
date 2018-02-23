@@ -1,4 +1,4 @@
-# Esmased vaated mängust
+# Esmased vaated mängust ja ülesehitus
 
 ## Mängu algusmenüü
 ![Esileht](https://github.com/TonisV/Game/blob/master/proto/screens/start-screen.png)
@@ -22,7 +22,7 @@
 **Helid**
 * taustamuusika
 
-**Graafika **
+**Graafika**
 * tausta video või illukas tehtud koomiks
 * nupp press space to skip (välja otsida graafikaga sobiv font, teksti sisestame unitys)
 * koomiksi tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
@@ -32,8 +32,10 @@
 ## Tasemed ja mängu menüüd
 **Esimene tase**
 ![Esimene tase](https://github.com/TonisV/Game/blob/master/proto/screens/level1.png)
+
 **F1 Help menu**
 ![F1 Help menüü](https://github.com/TonisV/Game/blob/master/proto/screens/help.png)
+
 **F2 Game menu**
 ![Mängu menüü](https://github.com/TonisV/Game/blob/master/proto/screens/menu.png)
 
@@ -73,4 +75,4 @@
 **Graafika**
 * nupp back (graafika illukas)
 * taustapilt (graafika illukas)
-* tiitrid (välja otsida graafikaga sobiv font, teksti sisestame unitys)
+* tiitrid ja eelmisse menüüsse liikumise tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
