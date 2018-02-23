@@ -44,11 +44,11 @@
 
 ## Lõpu video
 
-![Lõpu video](https://lh3.googleusercontent.com/p8d4W_ZcJxXR-hhAUoEujxQPfSIXhOMK9uxFnxQqFFejAiWkzA8FexVnhBq3BHAPcyett1J0lpofPotaXLXx=w2560-h917)
+![Lõpu video](https://github.com/TonisV/Game/blob/master/proto/screens/end-cutscene.png)
 
 ## Lõpptiitrid
 
-![Lõpptiitrid](https://lh3.googleusercontent.com/45zGNdyaamltx9a8yzRwlSEiSo3-ZU96wVdOLdzsZRjVHzHhQ9uWuts-Dr5wsptoBW3SdWwtu7I52x33d-vY=w2560-h917)
+![Lõpptiitrid](https://github.com/TonisV/Game/blob/master/proto/screens/end-credits.png)
 
 **Helid**
 * taustamuusika
