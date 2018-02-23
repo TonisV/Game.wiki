@@ -1,9 +1,7 @@
 # Esmased vaated mängust
 
 ## Esileht
-![Esileht](https://lh6.googleusercontent.com/vx6qLhhy-UAK_80D9pA6u-amkHs98Xg9VY2La-SbihDsZOCSxZlXUU6MxeKQzGiNQloa6jXo5zdNWTVZlRJS=w2560-h917)
-![F1 Help menüü](https://lh6.googleusercontent.com/F-jaNWCZPz_ADQcbuGeCwO9HqBthWr22eNBe21x6P_qu2yhMly2LQbB28IxXk_5_2DBUYj98KlfO-bXY1u6G=w1920-h917)
-![Mängu menüü](https://lh3.googleusercontent.com/CP_E3LWDwj1vC7W-S7EmKdV3slEp0WvGYPWzbkFm4SUGuOUmdIhOHUY3ngt_mH2fcYIeKDrpl4FqAbqJ8x-5=w1920-h917)
+![Esileht](https://github.com/TonisV/Game/blob/master/proto/screens/start-screen.png)
 
 **Helid**
 * taustamuusika
@@ -18,11 +16,13 @@
 
 ## Sissejuhatav video
 
-![Sissejuhatav video](https://lh5.googleusercontent.com/-s3HR9RuKZ2j6F6CC5lxSghfS4H1NPt49lWcnVHfzrNaDd5lstFR_crbUdCd775-6IJM655y1KabU0zSW9JF=w2560-h917)
+![Sissejuhatav video](https://github.com/TonisV/Game/blob/master/proto/screens/start-cutscene.png)
 
 ## Mäng ja tasemed
 **Esimene tase**
-![Esimene tase](https://lh4.googleusercontent.com/zjOiOSRxWQ1Y6chagi_lBouWVy3wLWnSha0B9_k1lwVYKWZZnlN2cKRC-HA_l7q2o1Pql-oz1jwvkWHrXSyp=w2560-h917-rw)
+![Esimene tase](https://github.com/TonisV/Game/blob/master/proto/screens/level1.png)
+![F1 Help menüü](https://github.com/TonisV/Game/blob/master/proto/screens/help.png)
+![Mängu menüü](https://github.com/TonisV/Game/blob/master/proto/screens/menu.png)
 
 **Helid**
 * taustamuusika
