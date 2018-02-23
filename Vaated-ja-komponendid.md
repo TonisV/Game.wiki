@@ -8,15 +8,23 @@
 * nupule vajutus
 
 **Graafika**
-* nupp start
-* nupp continue
-* nupp credits
-* nupp exit
-* taustapilt
+* nupp start (graafika illukas)
+* nupp continue (graafika illukas)
+* nupp credits (graafika illukas)
+* nupp exit (graafika illukas)
+* taustapilt (graafika illukas)
 
 ## Sissejuhatav video
 
 ![Sissejuhatav video](https://github.com/TonisV/Game/blob/master/proto/screens/start-cutscene.png)
+
+**Helid**
+* taustamuusika
+
+** Graafika **
+* tausta video või illukas tehtud koomiks
+* nupp press space to skip (välja otsida graafikaga sobiv font, teksti sisestame unitys)
+* koomiksi tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
 
 ## Mäng ja tasemed
 **Esimene tase**
@@ -55,6 +63,6 @@
 * nupule vajutus
 
 **Graafika**
-* nupp back
-* taustapilt
-* tiitrid
+* nupp back (graafika illukas)
+* taustapilt (graafika illukas)
+* tiitrid (välja otsida graafikaga sobiv font, teksti sisestame unitys)
