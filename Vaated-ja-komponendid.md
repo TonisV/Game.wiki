@@ -39,6 +39,19 @@
 **F2 Game menu**
 ![Mängu menüü](https://github.com/TonisV/Game/blob/master/proto/screens/menu.png)
 
+
+**Graafika menüüdele**
+* Help menu taust ja sobiv font tekstile (teksti sisestame unitys)
+* Game menu taust ja sobiv font tekstile (teksti sisestame unitys)
+
+**Graafika tasemele 1**
+* Tegelane tükkidena, et saaks unitys animeerida [vaata õpetust](https://design.tutsplus.com/articles/create-a-2d-sprite-sheet-for-unity-43-in-inkscape--vector-20104)
+* Terrain tükkidena, et saaks unitys kokku laduda 
+* Langev kivi
+* Ogad
+* Uks
+* Taustapilt vähemalt kahest kihist koosnev, et saaks animeerida
+
 **Helid**
 * taustamuusika
 * nupule vajutus
