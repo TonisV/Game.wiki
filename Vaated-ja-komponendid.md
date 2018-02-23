@@ -37,6 +37,8 @@
 * ogade hääl
 * seina langemine
 * laser
+* hapniku lõppemise hoiatus
+* mängija õhupuudus
 
 ## Lõpu video
 
