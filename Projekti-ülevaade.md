@@ -13,21 +13,42 @@
 
 ## Ajakava
 
+### Jaanuar
+
+26.01.2018 Sissejuhatus - aine eesmärk, töökorraldus, ajakava, hindamine.
+Meeskonnajuhtide määramine, meeskondade moodustamine.
+Mängumootoritega tutvumine. Ajurünnak.
+
 ### Veebruar
-* Veebruar 1-12  - Mängu idee ja ülesehitus, tööjaotus
-* Veebruar 12-18 - Graafika ja Unity projektiga alustamine
-* Veebruar 19-28 - Graafika disainimine, prototüübi programmeerimisega alustamine, 
+
+09.02.2018 Mängu idee tutvustamine – lühikese ettekande (u 5 minutit) vormis
+määratleda loodava mängu eesmärgid ja sisu, stiil ja graafika,
+mängumootori valik, formaat.
+
+23.02.2018 Mängu graafika esimeste kavandite esitlemine, mis määratlevad mängu
+visuaalse stiili. Esimeste mängumootoris sooritatud katsetuste esitamine.
 
 ### Märts
-* Märts 1-11 - Mängu heliga alustamine, mängu loogika programmeerimine, graafika
+
+09.03.2018 Praktika aruande nõuetega tutvumine! Töö meeskondades, edasiarengute
+tutvustamine juhendajatele.
+
+23.03.2018 Viimistletud mängugraafika esimeste tulemuste esitlemine! Töö
+meeskondades, edasiarengute tutvustamine juhendajatele.
 
 ### Aprill
-* Aprill -
 
-### Mai 
-* Mai -  
+13.04.2018 Esimeste helinäidiste esitlemine. Töö meeskondades, edasiarengute
+tutvustamine juhendajatele.
 
-### Juuni
-* Juuni 1-7 - Viimane lihv
-* Juuni 8   - Valmis mäng
+27.04.2018 Mängu kasutajaliidese mock-up’i esitlemine. Anda täpne ülevaade
+vaadetest, kontrolleritest, nuppudest, menüüdest jms. Töö meeskondades,
+edasiarengute tutvustamine juhendajatele.
+
+### Mai
+
+11.05.2018 Töö meeskondades, edasiarengute tutvustamine juhendajatele.
+
+25.05.2018 Testimiskõlbuliku mängu esitlemine. Meeskondades töö testimise ja
+vigade parandamise osas.
 
