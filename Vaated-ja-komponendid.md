@@ -1,6 +1,6 @@
-# Esmased vaated mängust ja ülesehitus
+# Esmased vaated ja ülesehitus
 
-## Mängu algusmenüü
+## Algusmenüü
 ![Esileht](https://github.com/TonisV/Game/blob/master/proto/screens/start-screen.png)
 
 **Helid**
@@ -16,7 +16,7 @@
 
 ***
 
-## Mängu sissejuhatav video/koomiks
+## Sissejuhatav video/koomiks
 ![Sissejuhatav video](https://github.com/TonisV/Game/blob/master/proto/screens/start-cutscene.png)
 
 **Helid**
@@ -29,7 +29,7 @@
 
 ***
 
-## Tasemed ja mängu menüüd
+## Tasemed ja menüüd
 **Esimene tase**
 ![Esimene tase](https://github.com/TonisV/Game/blob/master/proto/screens/level1.png)
 
@@ -59,7 +59,7 @@
 
 ***
 
-## Mängu lõpetav video/koomiks
+## Lõpetav video/koomiks
 ![Lõpu video](https://github.com/TonisV/Game/blob/master/proto/screens/end-cutscene.png)
 
 **Helid**
