@@ -22,6 +22,22 @@
 **Esimene tase**
 ![Esimene tase](https://lh4.googleusercontent.com/zjOiOSRxWQ1Y6chagi_lBouWVy3wLWnSha0B9_k1lwVYKWZZnlN2cKRC-HA_l7q2o1Pql-oz1jwvkWHrXSyp=w2560-h917-rw)
 
+**Helid**
+* taustamuusika
+* nupule vajutus
+* jalgade sahistamine
+* hüpe
+* kukkumine
+* pihta saamine
+* uksest sisenemine
+* vale uks
+* ogadega kera liikumine
+* kivi veeremine
+* kivi kukkumine
+* ogade hääl
+* seina langemine
+* laser
+
 ## Lõpu video
 
 ![Lõpu video](https://lh3.googleusercontent.com/p8d4W_ZcJxXR-hhAUoEujxQPfSIXhOMK9uxFnxQqFFejAiWkzA8FexVnhBq3BHAPcyett1J0lpofPotaXLXx=w2560-h917)
