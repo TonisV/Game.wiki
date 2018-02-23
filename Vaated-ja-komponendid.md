@@ -70,9 +70,7 @@
 
 **Helid**
 * taustamuusika
-* nupule vajutus
 
 **Graafika**
-* nupp back (graafika illukas)
 * taustapilt (graafika illukas)
 * tiitrid ja eelmisse menüüsse liikumise tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
