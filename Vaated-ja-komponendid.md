@@ -8,11 +8,11 @@
 * nupule vajutus
 
 **Graafika**
-* nupp start (graafika illukas)
-* nupp continue (graafika illukas)
-* nupp credits (graafika illukas)
-* nupp exit (graafika illukas)
-* taustapilt (graafika illukas)
+* nupp start
+* nupp continue
+* nupp credits
+* nupp exit
+* taustapilt
 
 ***
 
@@ -93,5 +93,5 @@
 * taustamuusika
 
 **Graafika**
-* taustapilt (graafika illukas)
+* taustapilt
 * tiitrid ja eelmisse menüüsse liikumise tekst (välja otsida graafikaga sobiv font, teksti sisestame unitys)
