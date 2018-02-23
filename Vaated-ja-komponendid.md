@@ -47,6 +47,7 @@
 **Graafika tasemele 1**
 * Tegelane tükkidena, et saaks unitys animeerida [vaata õpetust](https://design.tutsplus.com/articles/create-a-2d-sprite-sheet-for-unity-43-in-inkscape--vector-20104)
 * Terrain tükkidena, et saaks unitys kokku laduda 
+* Hapnikupudel mille tühjenemist animeerida
 * Langev kivi
 * Ogad
 * Uks
