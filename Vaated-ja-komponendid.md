@@ -1,5 +1,3 @@
-# Esmased vaated ja ülesehitus
-
 ## Algusmenüü
 ![Esileht](https://github.com/TonisV/Game/blob/master/proto/screens/start-screen.png)
 
